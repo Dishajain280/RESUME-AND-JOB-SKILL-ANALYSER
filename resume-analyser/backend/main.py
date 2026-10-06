@@ -141,6 +141,8 @@ else:  # metrics helper is a no-op when disabled
     from app.core.metrics import record_metrics  # noqa: F401
 
 
+import utils.transport
+import utils.session
 # ── Routes ────────────────────────────────────────────────────────────────────
 app.include_router(api_router, prefix=settings.API_V1_STR)
 
